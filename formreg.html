@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color:blueviolet;" align="center" >Student Registration Form</h1>
+    <fieldset>
+          <legend>Basic Information</legend>
+      Email ID: <input type="email" name="email"><br>
+      Roll No.: <input type="text" name="roll"><br>
+      Enroll ID: <input type="text" name="enroll"><br>
+      Phone No.: <input type="tel" name="phone"><br>
+      User ID: <input type="text" name="userid"><br>
+      Enter Password: <input type="password" name="password"><br>
+      Re-Enter Password: <input type="password" name="repassword"><br>
+      Upload Photo: <input type="file" name="photo"><br>
+    </fieldset>
+     Branch:
+      <select name="branch">
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="MECH">MECH</option>
+      </select><br>
+      Year of Studying:
+      <select name="year">
+        <option value="1st">1st</option>
+        <option value="2nd">2nd</option>
+        <option value="3rd">3rd</option>
+        <option value="4th">4th</option>
+      </select><br>
+    </fieldset>
+     <fieldset>
+      <legend>Personal Details</legend>
+      Father Name: <input type="text" name="father"><br>
+      Contact No.: <input type="tel" name="father_contact"><br>
+      Mother Name: <input type="text" name="mother"><br>
+      Contact No.: <input type="tel" name="mother_contact"><br>
+      Date of Birth: <input type="date" name="dob"><br>
+      Aadhaar No.: <input type="text" name="aadhaar"><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Address</legend>
+      Address1: <textarea name="address1"></textarea><br>
+      Address2: <textarea name="address2"></textarea><br>
+    </fieldset>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
